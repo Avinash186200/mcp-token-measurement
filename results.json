@@ -1,0 +1,214 @@
+{
+  "models": {
+    "claude-sonnet-5-5": {
+      "tool_prompt_tokens": 286,
+      "stable_across_runs": true,
+      "rows": [
+        {
+          "row": "R0",
+          "label": "baseline: one user message, no system prompt, no tools",
+          "input_tokens": 22,
+          "delta_vs_R0": 0,
+          "delta_net_of_tool_prompt": 0,
+          "chars_added": 0,
+          "all_runs": [
+            22,
+            22
+          ]
+        },
+        {
+          "row": "R1",
+          "label": "MCP, all tools up front",
+          "input_tokens": 2984,
+          "delta_vs_R0": 2962,
+          "delta_net_of_tool_prompt": 2676,
+          "chars_added": 6664,
+          "all_runs": [
+            2984,
+            2984
+          ]
+        },
+        {
+          "row": "R2",
+          "label": "MCP, deferred (approximation: tool names only)",
+          "input_tokens": 99,
+          "delta_vs_R0": 77,
+          "delta_net_of_tool_prompt": 77,
+          "chars_added": 162,
+          "all_runs": [
+            99,
+            99
+          ]
+        },
+        {
+          "row": "R3",
+          "label": "CLI, shell tool only",
+          "input_tokens": 385,
+          "delta_vs_R0": 363,
+          "delta_net_of_tool_prompt": 77,
+          "chars_added": 210,
+          "all_runs": [
+            385,
+            385
+          ]
+        },
+        {
+          "row": "R4",
+          "label": "CLI, shell tool + git --help output",
+          "input_tokens": 1107,
+          "delta_vs_R0": 1085,
+          "delta_net_of_tool_prompt": 799,
+          "chars_added": 2396,
+          "all_runs": [
+            1107,
+            1107
+          ]
+        },
+        {
+          "row": "R5",
+          "label": "Skill, idle (metadata line + shell tool)",
+          "input_tokens": 437,
+          "delta_vs_R0": 415,
+          "delta_net_of_tool_prompt": 129,
+          "chars_added": 391,
+          "all_runs": [
+            437,
+            437
+          ]
+        },
+        {
+          "row": "R6",
+          "label": "Skill, triggered (R5 + full SKILL.md)",
+          "input_tokens": 1131,
+          "delta_vs_R0": 1109,
+          "delta_net_of_tool_prompt": 823,
+          "chars_added": 2375,
+          "all_runs": [
+            1131,
+            1131
+          ]
+        }
+      ],
+      "date_utc": "2026-11-28 06:44 UTC"
+    },
+    "claude-opus-5-5": {
+      "tool_prompt_tokens": 286,
+      "stable_across_runs": true,
+      "rows": [
+        {
+          "row": "R0",
+          "label": "baseline: one user message, no system prompt, no tools",
+          "input_tokens": 22,
+          "delta_vs_R0": 0,
+          "delta_net_of_tool_prompt": 0,
+          "chars_added": 0,
+          "all_runs": [
+            22,
+            22
+          ]
+        },
+        {
+          "row": "R1",
+          "label": "MCP, all tools up front",
+          "input_tokens": 2984,
+          "delta_vs_R0": 2962,
+          "delta_net_of_tool_prompt": 2676,
+          "chars_added": 6664,
+          "all_runs": [
+            2984,
+            2984
+          ]
+        },
+        {
+          "row": "R2",
+          "label": "MCP, deferred (approximation: tool names only)",
+          "input_tokens": 99,
+          "delta_vs_R0": 77,
+          "delta_net_of_tool_prompt": 77,
+          "chars_added": 162,
+          "all_runs": [
+            99,
+            99
+          ]
+        },
+        {
+          "row": "R3",
+          "label": "CLI, shell tool only",
+          "input_tokens": 385,
+          "delta_vs_R0": 363,
+          "delta_net_of_tool_prompt": 77,
+          "chars_added": 210,
+          "all_runs": [
+            385,
+            385
+          ]
+        },
+        {
+          "row": "R4",
+          "label": "CLI, shell tool + git --help output",
+          "input_tokens": 1107,
+          "delta_vs_R0": 1085,
+          "delta_net_of_tool_prompt": 799,
+          "chars_added": 2396,
+          "all_runs": [
+            1107,
+            1107
+          ]
+        },
+        {
+          "row": "R5",
+          "label": "Skill, idle (metadata line + shell tool)",
+          "input_tokens": 437,
+          "delta_vs_R0": 415,
+          "delta_net_of_tool_prompt": 129,
+          "chars_added": 391,
+          "all_runs": [
+            437,
+            437
+          ]
+        },
+        {
+          "row": "R6",
+          "label": "Skill, triggered (R5 + full SKILL.md)",
+          "input_tokens": 1131,
+          "delta_vs_R0": 1109,
+          "delta_net_of_tool_prompt": 823,
+          "chars_added": 2375,
+          "all_runs": [
+            1131,
+            1131
+          ]
+        }
+      ],
+      "date_utc": "2026-11-28 06:44 UTC"
+    }
+  },
+  "meta": {
+    "date_utc": "2026-11-28 06:44 UTC",
+    "anthropic_sdk": "2.14.0",
+    "mcp_server_git": "2026.11.18",
+    "inspector": "2.16.0",
+    "git": "git version 2.39.5",
+    "python": "3.12.16",
+    "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.36",
+    "n_tools": 14,
+    "tool_names": [
+      "git_status",
+      "git_diff_unstaged",
+      "git_diff_staged",
+      "git_diff",
+      "git_commit",
+      "git_add",
+      "git_reset",
+      "git_log",
+      "git_create_branch",
+      "git_checkout",
+      "git_merge",
+      "git_show",
+      "git_branch",
+      "git_remote"
+    ],
+    "question": "Show the last 3 commits in this repository.",
+    "runs": 2
+  }
+}
